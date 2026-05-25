@@ -1,0 +1,37 @@
+/* style.css */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1b1b1b;
+  font-family: Arial, sans-serif;
+}
+
+/* Caixa principal */
+#caixa-magica{
+  width: 350px;
+  height: 350px;
+  background: #444;
+  border: 8px solid #222;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow:
+    0 0 20px rgba(0,0,0,0.6),
+    inset 0 0 15px rgba(255,255,255,0.1);
+  transition: 0.3s;
+  user-select: none;
+}
